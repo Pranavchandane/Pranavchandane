@@ -9,7 +9,7 @@ and looking for an internship or trainee role.
 ## Skills
 - **Security tools:** Nmap, Burp Suite, Metasploit, Wireshark, Kali Linux
 - **Networking:** TCP/IP, Linux command line
-- **Programming:** Python, SQL, Git
+- **Programming:** Bash, Python, SQL, Git
 
 ## Projects
 - **Hybrid IDS:** intrusion detection using rules, Isolation Forest and Random Forest
