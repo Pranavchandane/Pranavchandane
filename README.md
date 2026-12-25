@@ -1,18 +1,20 @@
-### Hi there 👋
+# Pranav Chandane
 
-<!--
-**Pranavchandane/Pranavchandane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year CSE student | Aspiring VAPT Analyst | Web and Network Security
 
-Here are some ideas to get you started:
+## About
+I'm building my skills in vulnerability assessment and penetration testing,
+and looking for an internship or trainee role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-I have made a project containing a basic calculator 
-using html,css & js.
+## Skills
+- **Security tools:** Nmap, Burp Suite, Metasploit, Wireshark, Kali Linux
+- **Networking:** TCP/IP, Linux command line
+- **Programming:** Python, SQL, Git
+
+## Projects
+- **Hybrid IDS:** intrusion detection using rules, Isolation Forest and Random Forest
+- **PhishGuard:** machine-learning phishing URL detection
+
+## Contact
+- [LinkedIn](https://linkedin.com/in/pranav-chandane-b247a5269)
+- pranavchandane12@gmail.com
